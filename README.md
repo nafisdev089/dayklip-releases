@@ -2,9 +2,6 @@
 
 An offline-first personal productivity app combining **Tasks**, **Spends**, and **Notes** in one minimalist interface — built as a PWA and signed Android APK.
 
-[https://img.shields.io/github/v/release/nafisdev089/dayklip-releases?label=release&style=flat-square]
-[https://img.shields.io/badge/platform-Web%20PWA%20%7C%20Android-111827?style=flat-square]
-[https://img.shields.io/badge/distribution-Signed%20APK-2563eb?style=flat-square]
 ## Live Links & Download
 
 - **Web App (PWA):** [dayklip.pages.dev](https://dayklip.pages.dev)
